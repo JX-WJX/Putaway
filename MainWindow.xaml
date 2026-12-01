@@ -1,0 +1,22 @@
+<Window x:Class="Putaway.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Putaway" Width="420" Height="500"
+        WindowStyle="None" AllowsTransparency="False"
+        Background="{DynamicResource WindowBackdrop}" ResizeMode="CanResizeWithGrip">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0" ResizeBorderThickness="6" GlassFrameThickness="0"/>
+    </WindowChrome.WindowChrome>
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Height="36" Background="#DD181818" MouseLeftButtonDown="DragWindow">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
+                <TextBlock Text="Putaway" Foreground="#EEEEEE" FontSize="13" VerticalAlignment="Center"/>
+                <Button Content="+" Width="28" Height="24" Margin="8,0,0,0" Click="AddFence" Background="#33444444" Foreground="#EEEEEE" BorderThickness="0"/>
+                <Button Content="x" Width="28" Height="24" Margin="4,0,0,0" Click="CloseClick" Background="#55333333" Foreground="#EEEEEE" BorderThickness="0"/>
+            </StackPanel>
+        </Border>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel x:Name="FenceHost" Margin="8"/>
+        </ScrollViewer>
+    </DockPanel>
+</Window>

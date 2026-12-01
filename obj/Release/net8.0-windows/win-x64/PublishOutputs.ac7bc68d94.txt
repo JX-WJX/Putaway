@@ -1,0 +1,2 @@
+C:\Users\hp\Desktop\Putaway\src\Putaway\bin\Release\net8.0-windows\win-x64\publish\Putaway.pdb
+C:\Users\hp\Desktop\Putaway\src\Putaway\bin\Release\net8.0-windows\win-x64\publish\Putaway.exe

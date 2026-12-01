@@ -1,0 +1,10 @@
+<Application x:Class="Putaway.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="WindowBackdrop" Color="#CC202020"/>
+        <SolidColorBrush x:Key="FenceBorder" Color="#55404040"/>
+        <SolidColorBrush x:Key="FenceHeader" Color="#DD303030"/>
+        <SolidColorBrush x:Key="FenceText" Color="#EEEEEE"/>
+    </Application.Resources>
+</Application>
